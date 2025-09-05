@@ -211,7 +211,7 @@ function collectPowerup(player, powerUp) {
 // TODO: Skriv denna funktion
 function updateScore() {
   document.getElementById("score").textContent = score;
-  document.getElementById("coins-left").textContent = 5 - coinsCollected;
+  document.getElementById("coins-left").textContent = winAmount - coinsCollected;
 }
 // =============================================================================
 // Win-condition (saknas!)
